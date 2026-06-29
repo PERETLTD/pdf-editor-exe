@@ -1,0 +1,25 @@
+WINDOWS EXE BUILD INSTRUCTIONS
+
+Use these steps on a Windows computer.
+
+1. Install Python from:
+   https://www.python.org/downloads/windows/
+
+   Important: tick "Add python.exe to PATH" during installation.
+
+2. Copy this whole folder to the Windows computer.
+
+3. Double-click:
+   build_windows.bat
+
+4. When it finishes, your shareable app is:
+   dist\PDF Number Editor.exe
+
+5. Send that EXE to the person who needs the tool.
+
+When they double-click the EXE, it starts the local PDF editor and opens the browser automatically.
+
+Notes:
+- The app runs locally on their own computer.
+- Their PDFs are not uploaded online.
+- Windows may show a SmartScreen warning because the EXE is not code-signed.
